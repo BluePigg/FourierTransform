@@ -1,4 +1,4 @@
-#include "FFT.h"
+#include "FFT.hpp"
 #include <cmath>
 #include <complex>
 #include <numbers>
@@ -70,5 +70,3 @@ void FFT(unsigned int N, std::vector<Complex> &X) {
     length *= 2;
   }
 }
-
-int main() { return 0; }
